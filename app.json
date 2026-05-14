@@ -1,17 +1,21 @@
 {
   "expo": {
-    "name": "todo-mobile",
-    "slug": "todo-mobile",
+    "name": "Todo simple",
+    "slug": "todo-simple",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "todomobile",
+    "scheme": "todosimple",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mohamedchettah.todo",
+      "buildNumber": "1"
     },
     "android": {
+      "package": "com.mohamedchettah.todo",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
